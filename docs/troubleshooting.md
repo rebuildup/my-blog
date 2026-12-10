@@ -1,6 +1,7 @@
 # Troubleshooting
 
 > よくある障害と復旧。
+> Worker / Coordinator を前提にした項目は、複数agentへ委譲する運用を導入した場合に適用する（現時点では単独agent運用。`docs/architecture.md` の Multi-agent runtime 節参照）。
 
 ## Branch / merge conflict
 
@@ -80,5 +81,5 @@
 1. 露出 source を記録 (commit SHA / log timestamp / chat id)。
 2. Infisical で該当 secret を即時 rotate。
 3. machine identity の scope を再評価。
-4. Issue を `security` ラベルで起票、`security-maintenance` の priority 判定へ。
+4. Issue を `security` ラベルで起票し、`security-maintenance`（導入時）または `docs/security.md` の基準で priority 判定する。
 5. 復旧まで release PR を block。

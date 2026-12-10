@@ -3,6 +3,12 @@
 複数プラットフォーム(Qiita / Zenn / note.com)に同時公開する記事を一元管理するためのリポジトリ。
 個人サイト(将来的にTanstack Start / Astro)からもサブモジュールとして取り込み可能。
 
+## Agent / contributor 向け入口
+
+- AI agent・新規contributorはまず [`AGENTS.md`](AGENTS.md) を読む（root contract。`CLAUDE.md` はそのadapter）
+- branch / PR / release の運用は `docs/development.md`、`docs/release.md`、`docs/adr/` を参照
+- 中断した作業の復旧は `AGENTS.md` の Skills 表にある `agent-recovery` から入る
+
 ## ディレクトリ構造
 
 ```

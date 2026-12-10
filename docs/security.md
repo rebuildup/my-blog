@@ -43,7 +43,8 @@
 ## Security audit (project に必要な場合)
 
 未知の security defect を能動的に探す必要がある project では
-`security-audit` Skill を導入する。
+aude-skills の `security-audit` Skill を `.agents/skills/skill-selection/SKILL.md` の手順で
+project-localへ導入してから適用する（現時点では未導入）。
 
 ### Coverage unit の作り方
 
@@ -53,8 +54,8 @@
 
 ### Audit 中の execution
 
-- target-controlled execution は `sandbox-runtime` の bounded local isolation に従う。
-- confirmed finding は `security-maintenance` の project-aware priority 判定を経て
+- target-controlled execution は `sandbox-runtime`（導入時）の bounded local isolation に従う。
+- confirmed finding は `security-maintenance`（導入時）の project-aware priority 判定を経て
   通常の Issue / remediation / quality / release workflow へ handoff。
 
 ## Vulnerability disclosure (外部向け)

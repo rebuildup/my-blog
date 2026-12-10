@@ -11,8 +11,15 @@ $RECYCLE.BIN/
 .idea/
 .vscode/
 
-# Local-only scratch space (future use)
+# Local-only scratch space
+/.tmp/
 /drafts/
+
+# Environment files (actual secret values are never committed)
+.env
+.env.*
+!.env.example
+!.env.*.example
 
 # Build artifacts (future use)
 /dist/
