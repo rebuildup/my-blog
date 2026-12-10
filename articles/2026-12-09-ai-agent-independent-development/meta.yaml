@@ -3,6 +3,7 @@ slug: ai-agent-independent-development
 created: 2026-12-09
 updated: 2026-12-10
 status: draft
+cover: images/github-activity.png
 tags:
   - "AI"
   - "AIエージェント"
@@ -17,3 +18,8 @@ publish:
     type: idea
   note:
     published: false
+  wantedly:
+    published: false
+notes:
+  cover_source: https://github.com/rebuildup
+  cover_captured: 2026-12-10

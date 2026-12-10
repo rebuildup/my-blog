@@ -3,6 +3,7 @@ slug: first-tool-sale
 created: 2026-12-09
 updated: 2026-12-10
 status: draft
+cover: images/aulymo-product.jpg
 tags:
   - 個人開発
   - After Effects
@@ -15,4 +16,6 @@ publish:
     published: false
     type: idea
   note:
+    published: false
+  wantedly:
     published: false
