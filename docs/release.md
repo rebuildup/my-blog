@@ -6,7 +6,8 @@
 
 - 1 sprint = **1 週間 (planning cadence)**。
 - 工期保証ではない。release date / roadmap / milestone / capacity / agent 数効果を見積もる場合は
-  **`agent-delivery-estimation` Skill** を使う。
+  aude-skills の `agent-delivery-estimation` Skill を `.agents/skills/skill-selection/SKILL.md` の手順で
+  評価・導入して使う（現時点では未導入。公開頻度の低い本repoでは通常不要）。
 - material unknown を任意の保守値で埋めず、必要なら `complete / conditional / unavailable` を返す。
 
 ## Version bump policy (default)

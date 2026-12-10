@@ -1,6 +1,7 @@
 # Architecture
 
-> durable architectural overview. Multi-agent runtime / data flow / non-negotiable boundaries.
+> durable architectural overview. data flow / non-negotiable boundaries.
+> agent運用の詳細は `AGENTS.md` と `docs/development.md` を参照。
 
 ## High-level shape
 
@@ -31,7 +32,9 @@ source of truth は **repository の `articles/`**。
 ```
 my-blog/
 ├── README.md                # 記事 schema / 運用規約 (既存)
-├── CLAUDE.md                # durable project entry point
+├── AGENTS.md                # AI agent / 開発者向け root contract (dispatcher)
+├── CLAUDE.md                # AGENTS.md へのadapter
+├── skills-lock.json         # 導入済みSkillの採用証跡
 ├── .gitignore
 ├── articles/                # 記事の canonical home
 │   └── YYYY-MM-DD-<slug>/
@@ -45,15 +48,17 @@ my-blog/
 │   ├── security.md
 │   ├── troubleshooting.md
 │   └── adr/
-├── .claude/                 # project-local AI agent config
-│   ├── settings.json
-│   └── agents/              # 任意 (必要時に追加)
-├── skills/                  # project-local Skills (必要時に追加)
-├── scripts/                 # validation / generation (TS / shell / PowerShell only)
+├── .agents/skills/          # project-local Agent Skills (--copy導入、lockと対でcommit)
+├── .claude/                 # project-local AI agent config (harness adapter)
+│   └── settings.json
 └── evals/                   # validation control reproduction
 ```
 
-## Multi-agent runtime
+`scripts/` やbuild成果物のdirectoryは現時点で存在しない。必要になった時点で所有機能の隣またはnative位置へ置く（配置契約: `.agents/skills/onboarding/SKILL.md` §2）。
+
+## Multi-agent runtime (optional・現時点で未導入)
+
+以下は複数agentへ作業を委譲する場合に適用するmodel。現時点ではorchestration系Skillを導入しておらず、通常は単独agentで作業する。委譲を導入する場合は `.agents/skills/skill-selection/SKILL.md` でSkillを評価・導入したうえで本節を有効化する。
 
 ### Roles
 

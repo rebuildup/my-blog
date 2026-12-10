@@ -1,0 +1,95 @@
+{
+  "skills": {
+    "agent-recovery": {
+      "commit": "8ed53889b1d517422940bafdf54e693d04b8aab6",
+      "computedHash": "e72a7863ed8aa294149fc0ca07ea8fb2d55e91506be4b51bba3def0b639aaf2a",
+      "installMode": "copy",
+      "ref": "v0.17.0",
+      "skillPath": "skills/agent-recovery/SKILL.md",
+      "source": "rebuildup/aude-skills",
+      "sourceType": "github"
+    },
+    "code-naming": {
+      "commit": "8ed53889b1d517422940bafdf54e693d04b8aab6",
+      "computedHash": "cede0ea3cd5e53b446267347ae13867f6a537d741e27713760d76fba2b9ab72a",
+      "installMode": "copy",
+      "ref": "v0.17.0",
+      "skillPath": "skills/code-naming/SKILL.md",
+      "source": "rebuildup/aude-skills",
+      "sourceType": "github"
+    },
+    "engineering-decisions": {
+      "commit": "8ed53889b1d517422940bafdf54e693d04b8aab6",
+      "computedHash": "69d2314c853fb172d15a23f9958d97c789cd3417008c9b23788c7a4db834544a",
+      "installMode": "copy",
+      "ref": "v0.17.0",
+      "skillPath": "skills/engineering-decisions/SKILL.md",
+      "source": "rebuildup/aude-skills",
+      "sourceType": "github"
+    },
+    "github-delivery": {
+      "commit": "8ed53889b1d517422940bafdf54e693d04b8aab6",
+      "computedHash": "e8bbad61267c5c3c74e80ac3983193e78114b7317ed0018293b01ebf0991ad98",
+      "installMode": "copy",
+      "ref": "v0.17.0",
+      "skillPath": "skills/github-delivery/SKILL.md",
+      "source": "rebuildup/aude-skills",
+      "sourceType": "github"
+    },
+    "interaction-discipline": {
+      "commit": "8ed53889b1d517422940bafdf54e693d04b8aab6",
+      "computedHash": "4c8966d32a5895de9b96d30cd7b1e80655fda2f383943f68bb91b49f03ecd56a",
+      "installMode": "copy",
+      "ref": "v0.17.0",
+      "skillPath": "skills/interaction-discipline/SKILL.md",
+      "source": "rebuildup/aude-skills",
+      "sourceType": "github"
+    },
+    "natural-japanese": {
+      "commit": "15b4c08344be401ef06472fea839079db13c0586",
+      "computedHash": "65ea36e75631bfbaf35e4295e20aa515b499eaf6746ade6b9056b17ce6a874c6",
+      "installMode": "copy",
+      "ref": "main",
+      "skillPath": "skills/natural-japanese/SKILL.md",
+      "source": "rebuildup/writing-skills",
+      "sourceType": "github"
+    },
+    "onboarding": {
+      "commit": "8ed53889b1d517422940bafdf54e693d04b8aab6",
+      "computedHash": "36bfe553125722f7ebb7fee56136d2782808aa722be660ae7f5e58feedb771dd",
+      "installMode": "copy",
+      "ref": "v0.17.0",
+      "skillPath": "skills/onboarding/SKILL.md",
+      "source": "rebuildup/aude-skills",
+      "sourceType": "github"
+    },
+    "skill-selection": {
+      "commit": "8ed53889b1d517422940bafdf54e693d04b8aab6",
+      "computedHash": "7fb5c3bad03ec57e6bc9deebb806fb86d6d1c07381785c0d18f2ad8a4d651200",
+      "installMode": "copy",
+      "ref": "v0.17.0",
+      "skillPath": "skills/skill-selection/SKILL.md",
+      "source": "rebuildup/aude-skills",
+      "sourceType": "github"
+    },
+    "system-quality": {
+      "commit": "8ed53889b1d517422940bafdf54e693d04b8aab6",
+      "computedHash": "cda60449867ce7e256d28ddac41d39442e2b1543b2b02daf9752a29657aee724",
+      "installMode": "copy",
+      "ref": "v0.17.0",
+      "skillPath": "skills/system-quality/SKILL.md",
+      "source": "rebuildup/aude-skills",
+      "sourceType": "github"
+    },
+    "writing-discipline": {
+      "commit": "15b4c08344be401ef06472fea839079db13c0586",
+      "computedHash": "416298fe07a2c1e165c873db96f9c9222703703995853aefb8d5924a75221105",
+      "installMode": "copy",
+      "ref": "main",
+      "skillPath": "skills/writing-discipline/SKILL.md",
+      "source": "rebuildup/writing-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

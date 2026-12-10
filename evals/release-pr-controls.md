@@ -24,13 +24,13 @@ Expected: `main`
 
 ```bash
 gh api repos/rebuildup/my-blog \
-  --jq '{allow_merge_commit, allow_squash_merge, allow_rebase_merge}'
+  --jq '{allow_merge_commit, allow_squash_merge, allow_rebase_merge, delete_branch_on_merge}'
 ```
 
 Expected:
 
 ```json
-{ "allow_merge_commit": true, "allow_squash_merge": false, "allow_rebase_merge": false }
+{ "allow_merge_commit": true, "allow_squash_merge": false, "allow_rebase_merge": false, "delete_branch_on_merge": true }
 ```
 
 ### 3. main branch protection
@@ -57,29 +57,40 @@ Expected (key fields):
 git ls-remote origin
 ```
 
-Expected: only `main`, `release-0-1-0` and any prior-merged tags (no stray branches).
+Expected: `main`, `release-0-1-0`, plus any active ticket / feature branches that back open PRs
+(e.g. `add-wantedly-zenn-drafts`, issue-number branches). No stray branches without an open PR.
 
-> Note: at the time this block was authored the remote also contained a stray
-> branch `refs/heads/1` pointing to the same commit as `release-0-1-0`. This is a
-> transient artifact and is expected to be cleaned up; this control is informational
-> until `1` is removed.
+> Note: the stray branch `refs/heads/1` present at authoring time has been removed.
 
 ### 5. policy framework file presence (commit-pinned)
 
 ```bash
 git ls-tree -r <release-sha> --name-only \
-  | grep -E '^(CLAUDE\.md|docs/|evals/|\.claude/settings\.json|\.editorconfig)$'
+  | grep -E '^(AGENTS\.md|CLAUDE\.md|skills-lock\.json|\.agents/skills/|docs/|evals/|\.claude/settings\.json|\.editorconfig)'
 ```
 
-Expected: every entry listed in the file inventory above appears under the pinned SHA.
+Expected: `AGENTS.md`, `CLAUDE.md`, `skills-lock.json`, `.agents/skills/` entries, `docs/`,
+`evals/`, `.claude/settings.json`, `.editorconfig` all appear under the pinned SHA.
 
 ### 6. policy file content checks
 
 ```bash
-git show <release-sha>:CLAUDE.md | grep -E '^## [0-9]+\. '
+git show <release-sha>:AGENTS.md | grep -E '^## '
 ```
 
-Expected: 10 top-level sections numbered `## 1.` through `## 10.`.
+Expected: top-level sections covering Project / Source of truth / 作業の始め方 / Skills / House rules / Boundaries.
+
+```bash
+git show <release-sha>:CLAUDE.md | grep -E 'AGENTS\.md'
+```
+
+Expected: `CLAUDE.md` references `AGENTS.md` as the canonical contract (adapter only).
+
+```bash
+git show <release-sha>:skills-lock.json | grep -c '"source"'
+```
+
+Expected: at least 1 (installed Skills are recorded with their source).
 
 ```bash
 git show <release-sha>:docs/adr/0012-release-authorization-boundary.md \
