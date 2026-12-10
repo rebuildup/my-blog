@@ -14,6 +14,8 @@
 
 もともとは自分の制作上の不便を解消するための開発でした。
 
+![Aulymoの商品画像](https://booth.pximg.net/ff9fba29-c4be-437f-bce0-db391d634cd7/i/6403113/c0ce40f2-5bdf-43ba-94d3-64a302c8c86e_base_resized.jpg)
+
 ## After Effectsの中に、別のアプリを作らない
 
 After Effectsは、もともと非常に優れた表現力を持つソフトウェアです。
@@ -30,6 +32,8 @@ After Effectsは、もともと非常に優れた表現力を持つソフトウ�
 
 既存のソフトウェアの可能性を広げることと、独自の仕組みを増やすことは必ずしも同じではありません。
 
+![Aulymoの操作画面](https://booth.pximg.net/ff9fba29-c4be-437f-bce0-db391d634cd7/i/6403113/a6a5a217-1377-4ca7-abb9-b8ee2fe4202a_base_resized.jpg)
+
 ## 作りたいものから、求められているものへ
 
 AulymoをBOOTHで販売し、初めて自分の作ったものが売れたとき、自分の発想と技術が、知らない誰かにとって価値を持つことを実感しました。
@@ -43,6 +47,8 @@ AulymoをBOOTHで販売し、初めて自分の作ったものが売れたとき
 C++とAfter Effects SDKを用いて開発し、パラメーターを調整しながら多様なスライス表現を作れるようにしました。MultiSlicerは無料で配布し、ソースコードも公開しています。
 
 自分が感じた不便だけでなく、他の制作者が実現したい表現も、開発の出発点になりました。
+
+![MultiSlicerの商品画像](https://booth.pximg.net/ff9fba29-c4be-437f-bce0-db391d634cd7/i/6872180/5ab61390-8b53-49c7-83aa-2c63c50e3a0a_base_resized.jpg)
 
 ## 作ったものが、使われ続ける
 
