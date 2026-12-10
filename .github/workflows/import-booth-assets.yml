@@ -1,0 +1,37 @@
+name: Import confirmed BOOTH article assets
+on:
+  push:
+    branches: [complete-wantedly-article-assets]
+    paths: ['.github/workflows/import-booth-assets.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download original JPEGs
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd articles/2026-12-09-first-tool-sale
+          mkdir -p images
+          curl --fail --location --retry 2 --connect-timeout 15 --max-time 60 'https://booth.pximg.net/ff9fba29-c4be-437f-bce0-db391d634cd7/i/6403113/c0ce40f2-5bdf-43ba-94d3-64a302c8c86e_base_resized.jpg' -o images/aulymo-product.jpg
+          curl --fail --location --retry 2 --connect-timeout 15 --max-time 60 'https://booth.pximg.net/ff9fba29-c4be-437f-bce0-db391d634cd7/i/6403113/a6a5a217-1377-4ca7-abb9-b8ee2fe4202a_base_resized.jpg' -o images/aulymo-ui.jpg
+          curl --fail --location --retry 2 --connect-timeout 15 --max-time 60 'https://booth.pximg.net/ff9fba29-c4be-437f-bce0-db391d634cd7/i/6872180/5ab61390-8b53-49c7-83aa-2c63c50e3a0a_base_resized.jpg' -o images/multislicer-product.jpg
+          python - <<'PY'
+          from pathlib import Path
+          for p in Path('images').glob('*.jpg'):
+              data = p.read_bytes()
+              assert data[:3] == b'\xff\xd8\xff' and data[-2:] == b'\xff\xd9', p
+              print(p, len(data))
+          PY
+          sha256sum images/*.jpg
+      - name: Commit only the three originals
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add articles/2026-12-09-first-tool-sale/images/aulymo-product.jpg articles/2026-12-09-first-tool-sale/images/aulymo-ui.jpg articles/2026-12-09-first-tool-sale/images/multislicer-product.jpg
+          git commit -m 'docs(blog): vendor three confirmed BOOTH originals'
+          git push origin HEAD:complete-wantedly-article-assets
