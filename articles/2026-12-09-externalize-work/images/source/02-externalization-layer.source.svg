@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="730" viewBox="0 0 900 730" role="img"><title>判断の外部化</title><desc>上は個別の判断、下は判断の外部化。AIによる並列実装層の位置は同じ。上では各開発に同じ修正指示が送られ、下では判断基準と知識参照・検査を連続した共有層として保持する。人間は基盤自体も設計し検証する。</desc>
+<rect x="0" y="0" width="900" height="730" rx="0" fill="#FAFAF8" stroke="none" stroke-width="1.5"/>
+<g transform="translate(0 0)">
+<text x="40" y="47" font-family="Noto Sans CJK JP" font-size="31" font-weight="700" fill="#24373B" text-anchor="start">個別の判断</text>
+<rect x="252" y="68" width="608" height="114" rx="0" fill="#EDF1EF" stroke="#AABDBA" stroke-width="1.2"/>
+<rect x="252" y="182" width="608" height="7" rx="0" fill="#CAD6D2" stroke="none" stroke-width="1.5"/>
+<text x="556.0" y="96" font-family="Noto Sans CJK JP" font-size="24" font-weight="500" fill="#667D80" text-anchor="middle">AIによる並列実装</text>
+<rect x="293" y="109" width="122" height="68" rx="3" fill="#FFFFFF" stroke="#24373B" stroke-width="2.1"/>
+<path d="M293 124 h122" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="302" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="308" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="314" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<path d="M327 142 l-9 8 9 8 M343 142 l9 8 -9 8 M340 139 l-8 22" fill="none" stroke="#24373B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="369" y="138" width="31" height="24" rx="3" fill="#EDF1EF" stroke="#24373B" stroke-width="1.8"/>
+<circle cx="378" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<circle cx="391" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<path d="M380 156 h8 M384 138 v-5" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="304" cy="173" r="9" fill="#F4E6DF" stroke="#B44F37" stroke-width="1.6"/>
+<path d="M304 168 v5" fill="none" stroke="#B44F37" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="304" cy="176" r="1" fill="#B44F37" stroke="none" stroke-width="1.5"/>
+<rect x="495" y="109" width="122" height="68" rx="3" fill="#FFFFFF" stroke="#24373B" stroke-width="2.1"/>
+<path d="M495 124 h122" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="504" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="510" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="516" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<path d="M529 142 l-9 8 9 8 M545 142 l9 8 -9 8 M542 139 l-8 22" fill="none" stroke="#24373B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="571" y="138" width="31" height="24" rx="3" fill="#EDF1EF" stroke="#24373B" stroke-width="1.8"/>
+<circle cx="580" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<circle cx="593" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<path d="M582 156 h8 M586 138 v-5" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="506" cy="173" r="9" fill="#F4E6DF" stroke="#B44F37" stroke-width="1.6"/>
+<path d="M506 168 v5" fill="none" stroke="#B44F37" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="506" cy="176" r="1" fill="#B44F37" stroke="none" stroke-width="1.5"/>
+<rect x="697" y="109" width="122" height="68" rx="3" fill="#FFFFFF" stroke="#24373B" stroke-width="2.1"/>
+<path d="M697 124 h122" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="706" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="712" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="718" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<path d="M731 142 l-9 8 9 8 M747 142 l9 8 -9 8 M744 139 l-8 22" fill="none" stroke="#24373B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="773" y="138" width="31" height="24" rx="3" fill="#EDF1EF" stroke="#24373B" stroke-width="1.8"/>
+<circle cx="782" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<circle cx="795" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<path d="M784 156 h8 M788 138 v-5" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="708" cy="173" r="9" fill="#F4E6DF" stroke="#B44F37" stroke-width="1.6"/>
+<path d="M708 168 v5" fill="none" stroke="#B44F37" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="708" cy="176" r="1" fill="#B44F37" stroke="none" stroke-width="1.5"/>
+<path d="M354 189 V205 M348 197 l6 -8 6 8" fill="none" stroke="#B44F37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(354 255) scale(1.12 .76) translate(-354 -338)">
+<path d="M288 273 h132 v122 h-79 l-17 14 v-14 h-36 Z" fill="#F4E6DF" stroke="#B44F37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M309 309 h88" fill="none" stroke="#B44F37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M309 332 h65" fill="none" stroke="#B44F37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M309 355 h79" fill="none" stroke="#B44F37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M354 309 V328" fill="none" stroke="#B44F37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M556 189 V205 M550 197 l6 -8 6 8" fill="none" stroke="#B44F37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(556 255) scale(1.12 .76) translate(-556 -338)">
+<path d="M490 273 h132 v122 h-79 l-17 14 v-14 h-36 Z" fill="#F4E6DF" stroke="#B44F37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M511 309 h88" fill="none" stroke="#B44F37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M511 332 h65" fill="none" stroke="#B44F37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M511 355 h79" fill="none" stroke="#B44F37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M556 309 V328" fill="none" stroke="#B44F37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M758 189 V205 M752 197 l6 -8 6 8" fill="none" stroke="#B44F37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(758 255) scale(1.12 .76) translate(-758 -338)">
+<path d="M692 273 h132 v122 h-79 l-17 14 v-14 h-36 Z" fill="#F4E6DF" stroke="#B44F37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M713 309 h88" fill="none" stroke="#B44F37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M713 332 h65" fill="none" stroke="#B44F37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M713 355 h79" fill="none" stroke="#B44F37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M758 309 V328" fill="none" stroke="#B44F37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M758 328 H219 V209 H161" fill="none" stroke="#B44F37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(122 209) scale(1.25) translate(-122 -209)">
+<circle cx="122" cy="194" r="12" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<path d="M99 235 v-9 q0-15 23-15 t23 15 v9 Z" fill="#24373B" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="122" y="270" font-family="Noto Sans CJK JP" font-size="23" font-weight="600" fill="#24373B" text-anchor="middle">確認・修正の反復</text>
+</g>
+<g transform="translate(0 355)">
+<text x="40" y="47" font-family="Noto Sans CJK JP" font-size="31" font-weight="700" fill="#24373B" text-anchor="start">判断の外部化</text>
+<rect x="252" y="68" width="608" height="114" rx="0" fill="#EDF1EF" stroke="#AABDBA" stroke-width="1.2"/>
+<rect x="252" y="182" width="608" height="7" rx="0" fill="#CAD6D2" stroke="none" stroke-width="1.5"/>
+<text x="556.0" y="96" font-family="Noto Sans CJK JP" font-size="24" font-weight="500" fill="#667D80" text-anchor="middle">AIによる並列実装</text>
+<rect x="293" y="109" width="122" height="68" rx="3" fill="#FFFFFF" stroke="#24373B" stroke-width="2.1"/>
+<path d="M293 124 h122" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="302" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="308" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="314" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<path d="M327 142 l-9 8 9 8 M343 142 l9 8 -9 8 M340 139 l-8 22" fill="none" stroke="#24373B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="369" y="138" width="31" height="24" rx="3" fill="#EDF1EF" stroke="#24373B" stroke-width="1.8"/>
+<circle cx="378" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<circle cx="391" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<path d="M380 156 h8 M384 138 v-5" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="495" y="109" width="122" height="68" rx="3" fill="#FFFFFF" stroke="#24373B" stroke-width="2.1"/>
+<path d="M495 124 h122" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="504" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="510" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="516" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<path d="M529 142 l-9 8 9 8 M545 142 l9 8 -9 8 M542 139 l-8 22" fill="none" stroke="#24373B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="571" y="138" width="31" height="24" rx="3" fill="#EDF1EF" stroke="#24373B" stroke-width="1.8"/>
+<circle cx="580" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<circle cx="593" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<path d="M582 156 h8 M586 138 v-5" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="697" y="109" width="122" height="68" rx="3" fill="#FFFFFF" stroke="#24373B" stroke-width="2.1"/>
+<path d="M697 124 h122" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="706" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="712" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<circle cx="718" cy="116.5" r="1.6" fill="#667D80" stroke="none" stroke-width="1.5"/>
+<path d="M731 142 l-9 8 9 8 M747 142 l9 8 -9 8 M744 139 l-8 22" fill="none" stroke="#24373B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="773" y="138" width="31" height="24" rx="3" fill="#EDF1EF" stroke="#24373B" stroke-width="1.8"/>
+<circle cx="782" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<circle cx="795" cy="148" r="1.8" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<path d="M784 156 h8 M788 138 v-5" fill="none" stroke="#24373B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="252" y="190" width="608" height="66" rx="0" fill="#E1ECE8" stroke="#266E68" stroke-width="1.2"/>
+<rect x="252" y="256" width="608" height="6" rx="0" fill="#B6CEC5" stroke="none" stroke-width="1.5"/>
+<rect x="252" y="269" width="608" height="66" rx="0" fill="#F0F4F0" stroke="#266E68" stroke-width="1.2"/>
+<rect x="252" y="335" width="608" height="6" rx="0" fill="#B6CEC5" stroke="none" stroke-width="1.5"/>
+<text x="268" y="230" font-family="Noto Sans CJK JP" font-size="23" font-weight="600" fill="#266E68" text-anchor="start">知識参照・検査</text>
+<text x="268" y="310" font-family="Noto Sans CJK JP" font-size="23" font-weight="600" fill="#266E68" text-anchor="start">判断基準</text>
+<g transform="translate(490 222) scale(.84) translate(-490 -222)">
+<path d="M490 209 l-15 24 M490 209 l15 24" fill="none" stroke="#266E68" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="490" cy="209" r="5.5" fill="#FFFFFF" stroke="#266E68" stroke-width="1.8"/>
+<circle cx="475" cy="233" r="5.5" fill="#FFFFFF" stroke="#266E68" stroke-width="1.8"/>
+<circle cx="505" cy="233" r="5.5" fill="#FFFFFF" stroke="#266E68" stroke-width="1.8"/>
+<circle cx="490" cy="222" r="28" fill="none" stroke="#B44F37" stroke-width="2.0"/>
+<path d="M510 242 l12 12" fill="none" stroke="#B44F37" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="524" y="231" font-family="Noto Sans CJK JP" font-size="25" font-weight="600" fill="#24373B" text-anchor="start">skill-graph</text>
+<g transform="translate(708 222) scale(.84) translate(-708 -222)">
+<path d="M708 203 l18 7 v12 q0 12 -18 21 q-18 -9 -18 -21 v-12 Z" fill="#FFFFFF" stroke="#266E68" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M700 222 l6 6 12 -13" fill="none" stroke="#266E68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="708" cy="222" r="28" fill="none" stroke="#B44F37" stroke-width="2.0"/>
+<path d="M728 242 l12 12" fill="none" stroke="#B44F37" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="742" y="231" font-family="Noto Sans CJK JP" font-size="25" font-weight="600" fill="#24373B" text-anchor="start">guard</text>
+<path d="M477 284 h17 l9 9 v27 h-26 Z M494 284 v9 h9" fill="#FFFFFF" stroke="#266E68" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M483 300 h12" fill="none" stroke="#266E68" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M483 307 h12" fill="none" stroke="#266E68" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M483 314 h8" fill="none" stroke="#266E68" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="519" y="310" font-family="Noto Sans CJK JP" font-size="24" font-weight="500" fill="#24373B" text-anchor="start">仕様・知識</text>
+<rect x="694" y="284" width="28" height="36" rx="2" fill="#FFFFFF" stroke="#266E68" stroke-width="1.8"/>
+<path d="M699 292 l3 3 4 -5 M709 292 h7" fill="none" stroke="#266E68" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M699 302 l3 3 4 -5 M709 302 h7" fill="none" stroke="#266E68" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M699 312 l3 3 4 -5 M709 312 h7" fill="none" stroke="#266E68" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="737" y="310" font-family="Noto Sans CJK JP" font-size="24" font-weight="500" fill="#24373B" text-anchor="start">検査規則</text>
+<path d="M241 190 H229 V341 H241 M229 209 H161" fill="none" stroke="#266E68" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(122 209) scale(1.25) translate(-122 -209)">
+<circle cx="122" cy="194" r="12" fill="#24373B" stroke="none" stroke-width="1.5"/>
+<path d="M99 235 v-9 q0-15 23-15 t23 15 v9 Z" fill="#24373B" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="122" y="270" font-family="Noto Sans CJK JP" font-size="23" font-weight="600" fill="#24373B" text-anchor="middle">基盤を設計・検証</text>
+</g>
+<path d="M40 350 H860" fill="none" stroke="#AABDBA" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

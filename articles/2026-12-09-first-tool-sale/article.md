@@ -10,11 +10,9 @@
 
 ミュージックビデオなどを制作する中で、歌詞に合わせて文字にアニメーションを付ける作業には、かなりの手間がかかります。文字ごとに動きを付け、時間差を設け、速度の変化を調整する。表現を変えようとすれば、それだけ作業も増えていきます。
 
-その反復作業をきっかけに開発したのが、After Effects向けのリリックモーション自動生成ツール「Aulymo」です。
+その反復作業をきっかけに開発したのが、After Effects向けのリリックモーション自動生成ツール[「Aulymo」](https://361do.booth.pm/items/6403113)です。
 
 もともとは自分の制作上の不便を解消するための開発でした。
-
-![Aulymoの商品画像](https://booth.pximg.net/ff9fba29-c4be-437f-bce0-db391d634cd7/i/6403113/c0ce40f2-5bdf-43ba-94d3-64a302c8c86e_base_resized.jpg)
 
 ## After Effectsの中に、別のアプリを作らない
 
@@ -28,11 +26,11 @@ After Effectsは、もともと非常に優れた表現力を持つソフトウ�
 
 既に優れた編集環境があるのに、その中に別のアプリケーションを作る必要があるのでしょうか。
 
-生成したアニメーションはAulymo自体に依存せず、After Effectsの標準機能として編集できます。自分の作ったツールを使い続けなくても、そのツールによって生まれた表現は残ります。
+生成したアニメーションはAulymo自体に依存せず、After Effectsの標準機能として編集できます。**自分の作ったツールを使い続けなくても、そのツールによって生まれた表現は残ります。**
 
 既存のソフトウェアの可能性を広げることと、独自の仕組みを増やすことは必ずしも同じではありません。
 
-![Aulymoの操作画面](https://booth.pximg.net/ff9fba29-c4be-437f-bce0-db391d634cd7/i/6403113/a6a5a217-1377-4ca7-abb9-b8ee2fe4202a_base_resized.jpg)
+![Aulymoの操作画面](images/aulymo-ui.jpg)
 
 ## 作りたいものから、求められているものへ
 
@@ -40,19 +38,24 @@ AulymoをBOOTHで販売し、初めて自分の作ったものが売れたとき
 
 それまで、自分が作りたいものや、自分にとって必要なものを作ることが好きでした。その気持ちは今も変わっていません。
 
-ただ、そこに「何が求められているのか」という新しい判断基準が加わりました。
+ただ、そこに「**何が求められているのか**」という新しい判断基準が加わりました。
 
-その後も映像制作ツールを開発しながら、利用者向けの意見箱を設置しました。そこに寄せられたアイデアから生まれたものの一つが、画像をランダムに分割するエフェクトプラグイン「MultiSlicer」です。
+その後も映像制作ツールを開発しながら、利用者向けの意見箱を設置しました。そこに寄せられたアイデアから生まれたものの一つが、画像をランダムに分割するエフェクトプラグイン[「MultiSlicer」](https://361do.booth.pm/items/6872180)です。
 
-C++とAfter Effects SDKを用いて開発し、パラメーターを調整しながら多様なスライス表現を作れるようにしました。MultiSlicerは無料で配布し、ソースコードも公開しています。
+C++と[After Effects SDK](https://ae-plugins.docsforadobe.dev/)を用いて開発し、パラメーターを調整しながら多様なスライス表現を作れるようにしました。MultiSlicerは無料で配布し、[ソースコード](https://github.com/rebuildup/Ae_MultiSlicer)も公開しています。
 
 自分が感じた不便だけでなく、他の制作者が実現したい表現も、開発の出発点になりました。
 
-![MultiSlicerの商品画像](https://booth.pximg.net/ff9fba29-c4be-437f-bce0-db391d634cd7/i/6872180/5ab61390-8b53-49c7-83aa-2c63c50e3a0a_base_resized.jpg)
+![MultiSlicerの商品画像](images/multislicer-product.jpg)
 
 ## 作ったものが、使われ続ける
 
-2026年12月8日時点で、公開した映像制作ツール全体の累計ダウンロード回数は15,779回、累計売上は390,140円になりました。
+2026年12月8日時点で、公開した映像制作ツール全体の実績は次のとおりです（自身の販売・配布実績の集計）。
+
+| 指標 | 累計 |
+| --- | ---: |
+| ダウンロード | 15,779回 |
+| 売上 | 390,140円 |
 
 公開したツールのいくつかは、1年以上経った現在もBOOTHの複数カテゴリで人気上位を維持しています。
 
@@ -78,8 +81,12 @@ C++とAfter Effects SDKを用いて開発し、パラメーターを調整しな
 
 **制作ツール・作品**
 
-- Aulymo：https://361do.booth.pm/items/6403113
-- MultiSlicer：https://361do.booth.pm/items/6872180
-- MultiSlicer ソースコード：https://github.com/rebuildup/Ae_MultiSlicer
-- BOOTH：https://361do.booth.pm/
-- ポートフォリオ：https://rebuildup.dev/portfolio
+- [Aulymo（配布・販売ページ）](https://361do.booth.pm/items/6403113)
+- [MultiSlicer（無料配布）](https://361do.booth.pm/items/6872180)
+- [MultiSlicer ソースコード](https://github.com/rebuildup/Ae_MultiSlicer)
+- [BOOTHショップ](https://361do.booth.pm/)
+- [ポートフォリオ](https://rebuildup.dev/portfolio)
+
+## 関連記事
+
+- [自分にできることを増やすために、自分でやることを減らす（原稿）](https://github.com/rebuildup/my-blog/blob/zenn/articles/externalize-work.md)

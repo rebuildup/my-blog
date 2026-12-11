@@ -3,6 +3,7 @@ slug: video-editing-intermediate-media
 created: 2026-12-09
 updated: 2026-12-10
 status: draft
+cover: images/slide-05.png
 tags:
   - "映像処理"
   - "データ構造"
@@ -16,4 +17,6 @@ publish:
     published: false
     type: tech
   note:
+    published: false
+  wantedly:
     published: false

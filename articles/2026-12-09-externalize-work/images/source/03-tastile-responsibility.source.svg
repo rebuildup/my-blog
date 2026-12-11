@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580" role="img" aria-labelledby="title desc">
+<title id="title">操作の改善と役割分担の再設計</title><desc id="desc">次の予定までに終わる作業を選びたいという同じ意思について、条件の組み立てを人間が行う設計とシステムが行う設計の比較。両方で条件の評価はシステムが行う。模式図。</desc>
+<defs>
+ <g id="person" fill="#24373B"><circle cx="0" cy="-20" r="14"/><path d="M-29 24v-9c0-16 14-22 29-22s29 6 29 22v9z"/></g>
+ <g id="condition" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="-19" y="-18" width="38" height="34" rx="2"/><path d="M-19 -7h38 M-10 -22v9 M10 -22v9"/><rect x="1" y="0" width="9" height="8" fill="currentColor" stroke="none"/>
+  <path d="M42 0h20"/>
+  <circle cx="98" cy="0" r="19"/><path d="M98 -11v11l9 6"/>
+  <path d="M146 -10l16 9-16 9M146 16h16"/>
+  <path d="M203 -19h30 M203 19h30 M207 -18c0 10 4 13 11 18-7 5-11 8-11 18 M229 -18c0 10-4 13-11 18 7 5 11 8 11 18"/>
+ </g>
+ <g id="evaluate" stroke="#236D67" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-24 -16h26 M-24 -3h17 M-24 10h11"/><circle cx="14" cy="9" r="17" fill="#236D67" stroke="none"/><path d="M5 9l6 6 12-13" stroke="#FAFAF8"/></g>
+ <g id="arrow" stroke="#667D80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 0h38m-10-8 10 8-10 8"/></g>
+</defs>
+<rect width="900" height="580" fill="#FAFAF8"/>
+<g font-family="Noto Sans CJK JP" fill="#24373B">
+ <text x="40" y="45" font-weight="700" font-size="27">操作を簡単にする</text>
+ <!-- Human intent and manual condition construction -->
+ <use href="#person" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#person" transform="translate(106 148)"/>
+ <text x="106" y="207" text-anchor="middle" font-size="22" font-weight="500">意思</text>
+ <use href="#arrow" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#arrow" transform="translate(170 145)"/>
+ <g color="#B44F37"><use href="#condition" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#condition" transform="translate(272 145) scale(1.24)"/></g>
+ <text x="406" y="202" text-anchor="middle" font-size="23" font-weight="500" fill="#B44F37">条件を組み立てる</text>
+ <use href="#arrow" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#arrow" transform="translate(594 145)"/>
+ <g stroke="#236D67" stroke-width="2.5" fill="#E6EEEA" stroke-linejoin="round"><path d="M668 94h182v104H668z"/><path d="M759 198v13m-24 0h48" fill="none" stroke-linecap="round"/></g>
+ <use href="#evaluate" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#evaluate" transform="translate(759 145) scale(1.4)"/>
+ <text x="759" y="246" font-size="22" text-anchor="middle" fill="#236D67">システム</text>
+ <!-- The same condition becomes part of the system -->
+ <text x="40" y="318" font-weight="700" font-size="27">操作の必要性を見直す</text>
+ <use href="#person" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#person" transform="translate(106 421)"/>
+ <text x="106" y="480" text-anchor="middle" font-size="22" font-weight="500">意思</text>
+ <use href="#arrow" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#arrow" transform="translate(170 418)"/>
+ <g stroke="#236D67" stroke-width="2.5" fill="#E6EEEA" stroke-linejoin="round"><path d="M240 367h610v104H240z"/><path d="M545 471v13m-24 0h48" fill="none" stroke-linecap="round"/></g>
+ <g color="#236D67"><use href="#condition" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#condition" transform="translate(272 418) scale(1.24)"/></g>
+ <use href="#arrow" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#arrow" transform="translate(594 418)"/>
+ <use href="#evaluate" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#evaluate" transform="translate(759 418) scale(1.4)"/>
+ <text x="545" y="521" font-size="22" text-anchor="middle" fill="#236D67">システム</text>
+</g></svg>

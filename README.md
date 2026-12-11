@@ -36,6 +36,7 @@ slug: my-topic              # URL等に使用する識別子
 created: 2026-09-27         # 作成日 (ISO 8601)
 updated: 2026-09-27         # 最終更新日 (ISO 8601)
 status: published           # draft | published | archived
+cover: images/cover.png     # 記事ディレクトリ基準の相対パス（カバーがある場合）
 tags:
   - tech
   - example
@@ -61,6 +62,8 @@ notes:
 - `publish.<platform>.published` でプラットフォーム別の公開状態を管理する
 - プラットフォーム固有の追加設定が必要になったら、各 `publish.<platform>` セクション内に自由キーで追加してよい
 - `slug` は `article.md` のファイル名やディレクトリ名と揃えるのを推奨
+- `cover` はカバー画像がある場合に指定する。`article.md` の画像参照と同様、記事ディレクトリ内の `images/` を基準とする相対パスで、実ファイルを収録する。既存のカバーなし記事では省略できる。
+- カバーおよび本文画像は外部URLに依存させない。公開プラットフォームへの画像アップロード・パス変換は投稿側で行い、正本の相対パスは維持する。
 
 ## プラットフォームへの公開ワークフロー
 
@@ -81,7 +84,7 @@ git submodule add <my-blogのURL> content/blog-source
 
 - `content/blog-source/articles/<dir>` をそのままコピー、もしくは読み込んで使う
 - `article.md` は純粋なMarkdownなので、frontmatterの追加やSSG固有の形式変換は取り込み側で行う
-- 画像パスは記事ディレクトリからの相対パス(`images/foo.png`)で書かれているため、コピー先でもそのまま使える
+- 本文と `meta.yaml` の `cover` の画像パスは記事ディレクトリからの相対パス(`images/foo.png`)で書かれているため、コピー先でもそのまま使える
 
 ## Conventions(命名・運用ルール)
 
