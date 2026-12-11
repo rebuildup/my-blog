@@ -1,4 +1,12 @@
-# AIエージェントに頼らないAIエージェント駆動開発
+---
+title: "AIエージェントに頼らないAIエージェント駆動開発"
+emoji: "🤖"
+type: "idea"
+topics: ["AI","AIエージェント","開発プロセス","個人開発","Rust"]
+published: true
+---
+
+![AIエージェントに頼らないAIエージェント駆動開発](/images/ai-agent-independent-development/github-activity.png)
 
 現在、私は月100ドル以内という予算制約のもと、30体近くのAIエージェントを常時稼働させ、20以上のプロジェクトを並行開発しています。
 
@@ -54,7 +62,7 @@ https://github.com/rebuildup/aude-skills
 
 知識が存在することと、その知識に到達できることは別の問題です。
 
-![skill-graphの構成](images/skill-graph-architecture.png)
+![skill-graphの構成](/images/ai-agent-independent-development/skill-graph-architecture.png)
 
 そこで、タスクに関連するスキルを推薦し、エージェントが読み込んだ文書内の参照リンクを届けるRust製ツール「skill-graph」を開発しました。
 
@@ -62,7 +70,7 @@ https://github.com/rebuildup/aude-skills
 
 各58セッション、合計116セッションの実験では、必要なスキルへの到達率が36.5%から94.2%に向上しました。1セッションあたりのスキル読み込み回数も、平均0.621回から2.069回に増加しています。
 
-![スキル到達率と読み込み回数の比較実験](images/skill-graph-usage-effect.png)
+![スキル到達率と読み込み回数の比較実験](/images/ai-agent-independent-development/skill-graph-usage-effect.png)
 
 ただし、この結果は推薦情報を模擬的に付加した実験条件での測定です。現行の参照リンク提示機能全体の効果や、実装の成功率を示したものではありません。
 

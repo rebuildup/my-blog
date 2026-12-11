@@ -1,4 +1,12 @@
-# 初めて自分の作ったものが売れた日
+---
+title: "初めて自分の作ったものが売れた日"
+emoji: "🛠"
+type: "idea"
+topics: ["個人開発","AfterEffects","映像制作","プロダクト開発"]
+published: true
+---
+
+![初めて自分の作ったものが売れた日](/images/first-tool-sale/aulymo-product.jpg)
 
 初めて自分の作ったツールが売れたとき、これで生きていこうと思いました。
 
@@ -30,7 +38,7 @@ After Effectsは、もともと非常に優れた表現力を持つソフトウ�
 
 既存のソフトウェアの可能性を広げることと、独自の仕組みを増やすことは必ずしも同じではありません。
 
-![Aulymoの操作画面](images/aulymo-ui.jpg)
+![Aulymoの操作画面](/images/first-tool-sale/aulymo-ui.jpg)
 
 ## 作りたいものから、求められているものへ
 
@@ -46,7 +54,7 @@ C++とAfter Effects SDKを用いて開発し、パラメーターを調整しな
 
 自分が感じた不便だけでなく、他の制作者が実現したい表現も、開発の出発点になりました。
 
-![MultiSlicerの商品画像](images/multislicer-product.jpg)
+![MultiSlicerの商品画像](/images/first-tool-sale/multislicer-product.jpg)
 
 ## 作ったものが、使われ続ける
 
